@@ -1,24 +1,29 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-body{
+
+body {
     font-family: "DM Sans", sans-serif;
     position: relative;
 }
-:root{
-    --column-n:3;
+
+:root {
+    --column-n: 3;
 }
-.container{
+
+.container {
     margin: 0 auto;
     max-width: 1200px;
     min-width: 430px;
 }
-.flex{
+
+.flex {
     display: flex;
 }
-header{
+
+header {
     margin-top: 20px;
     justify-content: space-between;
     padding: 20px;
@@ -26,39 +31,130 @@ header{
     align-items: center;
 }
 
-.check{
+.check {
     color: gray;
-    font-size: clamp(10px,2vw,18px);
-    justify-content:center;
+    font-size: clamp(10px, 2vw, 18px);
+    justify-content: center;
     align-items: center;
 }
-.check i{
-    font-size: clamp(15px,3vw,40px);
-    margin: 0 10px  0 5px ;
+
+.check i {
+    font-size: clamp(15px, 3vw, 40px);
+    margin: 0 10px 0 5px;
 }
-.p-header :first-child{
-    font-size:clamp(20px,6vw,55px);
+
+.p-header :first-child {
+    font-size: clamp(20px, 6vw, 55px);
     font-weight: bold;
 }
-.p-header :last-child{
+
+.p-header :last-child {
     color: gray;
-    font-size: clamp(10px,2vw,18px);
-    
+    font-size: clamp(10px, 2vw, 18px);
+
 }
-.cards{
+
+.cards {
     flex-wrap: wrap;
     gap: 20px;
     padding: 20px;
+    justify-content: space-around;
 
 }
-.card{
+
+.card {
     margin-top: 50px;
     flex-basis: calc((100% /var(--column-n)) - (20px * (var(--column-n)-1)) / var(--column-n));
     border-radius: 20px;
-    box-shadow:  0px 5px 10px rgba(0, 0, 0, 0.15);
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.15);
     min-height: 700px;
     flex-shrink: 0;
     flex-grow: 1;
     min-width: 300px;
-    background-color: aqua;
+    padding: 50px;
+    gap: 30px;
+    flex-direction: column;
+}
+
+.card-purple {
+    background-color: hsl(256, 76%, 53%);
+    color: white;
+}
+.card-purple .month{
+    color: white;
+}
+
+ul {
+    list-style: none;
+    margin-left: 20px;
+    font-size: clamp(10px, 3vw, 18px);
+    line-height: 40px;
+}
+
+.plan {
+    flex-direction: column;
+}
+
+.name-plan {
+    font-size: clamp(25px, 8vw, 40px);
+    font-weight: bold;
+}
+
+.detail-plan {
+    color: gray;
+    font-size: clamp(10px, 3vw, 20px);
+}
+
+.card p {
+    text-align: center;
+}
+
+.dolar {
+    font-size: clamp(10px, 3vw, 20px);
+}
+
+.price {
+    font-size: clamp(25px, 8vw, 60px);
+    font-weight: bold;
+}
+
+.month {
+    color: gray;
+    font-size: clamp(10px, 3vw, 20px);
+}
+
+.scont {
+    background-color: rgb(209, 208, 207);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.btn-purple {
+    background-color: hsl(256, 76%, 53%);
+    width: 80%;
+    margin: 0 auto;
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+    color: white;
+    font-size: clamp(10px, 3vw, 15px);
+}
+
+.btn-white {
+    background-color: hsl(240, 2%, 90%);
+    width: 80%;
+    margin: 0 auto;
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+    color: hsl(256, 76%, 53%);
+    font-size: clamp(10px, 3vw, 15px);
+    font-weight: bold;
+}
+
+.scont-2 {
+    background-color: rgb(209, 208, 207);
+    border-radius: 10px;
+    padding: 10px;
+    color: black;
 }
